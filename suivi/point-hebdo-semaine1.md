@@ -1,7 +1,6 @@
 # Point Hebdo - Projet Picsou
 
-Date : Mardi 15 décembre 2026
-Semaine n° 1
+Date : Mardi 15 décembre 2026 Semaine n° 1
 
 ## Tâches réalisées cette semaine
 
